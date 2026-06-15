@@ -40,9 +40,9 @@ flowchart TB
     Cam -->|upload .dav| S1
     S1 -->|blob + clips row| S2
     S2 --> S3 --> S4 --> S5
-    S5 -->|CV proposals (high-recall)| S6
+    S5 -->|"CV proposals (high-recall)"| S6
     S5 -->|cv_proposer judgments| S7
-    S6 -->|vlm_verifier verdict (overrides)| S7
+    S6 -->|"vlm_verifier verdict (overrides)"| S7
     S7 --> S8
     S7 --> S9
     S9 -.->|labels flywheel| DB
